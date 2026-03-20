@@ -9,6 +9,6 @@ async function bootstrap() {
   app.useStaticAssets(path.resolve(__dirname, '..', 'boilerplate', 'public'), {
     prefix: '/',
   });
-  await app.listen(process.env.PORT ?? 3001);
+  await app.listen(process.env.PORT ?? 3000);
 }
 bootstrap();
