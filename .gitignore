@@ -1,0 +1,17 @@
+node_modules
+dist
+tmp
+
+# Boilerplate node_modules (se instala en build)
+boilerplate/node_modules
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode
+.idea
+.DS_Store
+*.sw?
